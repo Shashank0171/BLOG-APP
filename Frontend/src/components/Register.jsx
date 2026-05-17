@@ -44,8 +44,8 @@ function Register() {
       // Determine URL based on role
       const url =
         role === "author"
-          ? "http://localhost:4000/author-api/users"
-          : "http://localhost:4000/user-api/users";
+          ? "https://blog-app-1-s5xa.onrender.com/author-api/users"
+          : "https://blog-app-1-s5xa.onrender.com/user-api/users";
 
       const resObj = await axios.post(url, formData, {
         headers: { "Content-Type": "multipart/form-data" },
